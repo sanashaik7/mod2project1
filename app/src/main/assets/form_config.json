@@ -1,0 +1,23 @@
+[
+  {
+    "fieldId": "name",
+    "type": "text",
+    "label": "Full Name",
+    "isRequired": true,
+    "hint": "Enter your name"
+  },
+  {
+    "fieldId": "email",
+    "type": "text",
+    "label": "Email Address",
+    "isRequired": true,
+    "hint": "Enter your email"
+  },
+  {
+    "fieldId": "age",
+    "type": "number",
+    "label": "Age",
+    "isRequired": false,
+    "hint": "Enter your age"
+  }
+]
